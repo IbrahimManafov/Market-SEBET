@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=BBH+Bogle&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Science+Gothic:wght@100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.row {
+  max-width: 1600px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.boxHead{
+  border: 1px solid #e5e5e5;
+  width: 1200px;
+  border-radius: 16px;
+  padding: 25px;
+  height: 730px;
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  background: #f8f9ff;
+}
+
+.kingbox{
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  padding: 50px;
+}
+
+
+.box{
+  border: 1px solid transparent;
+  width: 260px;
+  height: 310px;
+  border-radius: 14px;
+  background: white;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  gap: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.25s;
+}
+
+.box:hover{
+  transform: translateY(-6px);
+}
+
+.box img{
+  width: 80%;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.box h1{
+  border: 1px solid transparent ;
+  background-color: transparent;
+  width: 100%;
+  font-size: 25px;
+  color: black;
+  font-weight: 600
+}
+
+.box h2{
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.box h3{
+  color: blue;
+  font-size: 20px;
+}
+
+.box button{
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+  background-color: blue;
+  color: white;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  transition: 0.2s;
+}
+
+.box button:hover{
+  transform: scale(1.04);
+  background-color: #003cff;
+}
+
+
+.BoxBuy{
+  border: 1px solid #e5e5e5;
+  width: 400px;
+  border-radius: 16px;
+  height: 730px;
+  padding: 15px;
+  display: flex;
+  text-align: center;
+  gap: 15px;
+  flex-direction: column;
+  background: #f8f9ff;
+}
+
+.BoxBuy h1{
+  background: linear-gradient(90deg,#0044ff,#2a6bff);
+  color: white;
+  font-weight: 600;
+  font-size: 22px;
+  border-radius: 6px;
+  padding: 5px;
+}
+
+.Buy{
+  border: 1px solid transparent;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  background: white;
+  color: black;
+  font-size: 17px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.Buy h2{
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.Buy p{
+  color: blue;
+  font-weight: 700;
+}
