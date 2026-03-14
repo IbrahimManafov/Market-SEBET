@@ -116,14 +116,15 @@
 .BoxBuy{
   border: 1px solid #e5e5e5;
   width: 400px;
-  border-radius: 16px;
   height: 730px;
+  border-radius: 16px;
   padding: 15px;
   display: flex;
-  text-align: center;
-  gap: 15px;
   flex-direction: column;
+  gap: 15px;
+  text-align: center;
   background: #f8f9ff;
+  overflow-y: auto;
 }
 
 .BoxBuy h1{
